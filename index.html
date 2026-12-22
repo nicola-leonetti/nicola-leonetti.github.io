@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Nicola Leonetti</title>
+    <meta name="author" content="Nicola Leonetti">
+    <meta name="description" content="Nicola Leonetti — MSc student at the University of Bologna working on computer vision, deep learning, and computer graphics.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Nicola Leonetti">
+    <meta property="og:description" content="MSc student at the University of Bologna working on computer vision, deep learning, and computer graphics.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nicola-leonetti.github.io/">
+    <meta property="og:image" content="https://nicola-leonetti.github.io/images/NicolaLeonetti.jpg">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="preload" href="fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/lato-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Nicola Leonetti</h1>
+          <p>
+            I am a <strong>last-year MSc student</strong> at <strong>University of Bologna</strong>, currently working at <strong>TUM</strong> on robustness of 3D foundation models for my master thesis. I expect to graduate in February 2027.
+            In Bologna, I co-founded the local chapter of <strong>BAINSA</strong>, a student association for AI research.
+            I am currently <strong>looking for PhD positions</strong> starting in 2027.
+          </p>
+          <p class="bio-links">
+            <a href="data/NicolaLeonetti-CV.pdf">CV</a> &nbsp;/&nbsp;
+            <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Leonetti,+N">arXiv</a> &nbsp;/&nbsp;
+            <a href="https://github.com/nicola-leonetti">GitHub</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <a href="images/NicolaLeonetti.jpg"><img src="images/NicolaLeonetti.jpg" alt="Nicola Leonetti" width="560" height="560" fetchpriority="high"></a>
+        </div>
+      </header>
+
+      <section class="section-header">
+        <h2>Research and projects</h2>
+        <p>
+          I am mainly interested in computer vision, deep learning and computer graphics.
+        </p>
+      </section>
+
+      <section class="papers">
+      <!--
+      To add a paper or project, copy this block and remove the comment markers.
+      Add class "highlighted" to the article for a yellow background.
+      The ".two" layer (a video or a second image) is shown on hover; delete it if unused.
+
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/project.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/project.jpg" alt="Project title" width="160" height="160" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://arxiv.org/abs/XXXX.XXXXX" class="papertitle">Project title</a>
+          <div class="paper-authors"><strong>Nicola Leonetti</strong>, <a href="https://example.com/">Co-author</a></div>
+          <div class="paper-venue"><em>arXiv</em>, 2026</div>
+          <div class="paper-links"><a href="https://arxiv.org/abs/XXXX.XXXXX">arXiv</a> / <a href="https://github.com/nicola-leonetti/">code</a></div>
+          <p class="paper-desc">One or two sentences describing the work.</p>
+        </div>
+      </article>
+      -->
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Website template by <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      document.querySelectorAll('.paper').forEach(function(card) {
+        var thumb = card.querySelector('.one');
+        if (!thumb) return;
+        var video = thumb.querySelector('.two video');
+        if (video && window.matchMedia('(hover: hover)').matches) {
+          card.addEventListener('mouseenter', function() { video.play().catch(function() {}); });
+          card.addEventListener('mouseleave', function() { video.pause(); });
+        }
+        var moved = false;
+        thumb.addEventListener('touchstart', function() { moved = false; }, {passive: true});
+        thumb.addEventListener('touchmove', function() { moved = true; }, {passive: true});
+        thumb.addEventListener('touchend', function() {
+          if (moved) return;
+          var active = !card.classList.contains('hover-active');
+          document.querySelectorAll('.paper.hover-active').forEach(function(other) {
+            other.classList.remove('hover-active');
+            var ov = other.querySelector('.two video');
+            if (ov) ov.pause();
+          });
+          if (active) {
+            card.classList.add('hover-active');
+            if (video) video.play().catch(function() {});
+          }
+        }, {passive: true});
+      });
+    </script>
+  </body>
+</html>
