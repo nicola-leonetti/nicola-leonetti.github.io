@@ -49,11 +49,16 @@
       </section>
 
       <section class="papers">
-      <!-- Thumbnails use images/placeholder.svg: replace with a 160x160 image (and optionally a hover video in a ".two" layer, as in the template). -->
+      <!-- Thumbnails: a 320x320 jpg, plus an optional 320x320 mp4 in the ".two" layer that plays on hover. images/placeholder.svg marks a missing one. -->
       <article class="paper">
         <div class="paper-media">
           <div class="one">
-            <img src="images/placeholder.svg" alt="AnyPrune" width="160" height="160">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/anyprune.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/anyprune.jpg" alt="AnyPrune" width="160" height="160">
           </div>
         </div>
         <div class="paper-info">
@@ -81,7 +86,12 @@
       <article class="paper">
         <div class="paper-media">
           <div class="one">
-            <img src="images/placeholder.svg" alt="CUDA C raytracer" width="160" height="160">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/raytracer.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/raytracer.jpg" alt="CUDA C raytracer" width="160" height="160">
           </div>
         </div>
         <div class="paper-info">
@@ -96,6 +106,7 @@
 
       <footer class="site-footer">
         <p>
+          Last updated: December 2026.<br>
           Website template by <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
         </p>
       </footer>
