@@ -12,6 +12,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://nicola-leonetti.github.io/">
     <meta property="og:image" content="https://nicola-leonetti.github.io/images/NicolaLeonetti.jpg">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
     <link rel="preload" href="fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -43,36 +44,54 @@
       <section class="section-header">
         <h2>Research and projects</h2>
         <p>
-          I am mainly interested in computer vision, deep learning and computer graphics.
+          I am mainly interested in <strong>computer vision</strong>, <strong>deep learning</strong> and <strong>computer graphics</strong>.
         </p>
       </section>
 
       <section class="papers">
-      <!--
-      To add a paper or project, copy this block and remove the comment markers.
-      Add class "highlighted" to the article for a yellow background.
-      The ".two" layer (a video or a second image) is shown on hover; delete it if unused.
-
+      <!-- Thumbnails use images/placeholder.svg: replace with a 160x160 image (and optionally a hover video in a ".two" layer, as in the template). -->
       <article class="paper">
         <div class="paper-media">
           <div class="one">
-            <div class="two">
-              <video muted loop playsinline preload="none">
-                <source src="images/project.mp4" type="video/mp4">
-              </video>
-            </div>
-            <img src="images/project.jpg" alt="Project title" width="160" height="160" loading="lazy">
+            <img src="images/placeholder.svg" alt="AnyPrune" width="160" height="160">
           </div>
         </div>
         <div class="paper-info">
-          <a href="https://arxiv.org/abs/XXXX.XXXXX" class="papertitle">Project title</a>
-          <div class="paper-authors"><strong>Nicola Leonetti</strong>, <a href="https://example.com/">Co-author</a></div>
+          <a href="https://nicola-leonetti.github.io/anyprune/" class="papertitle">AnyPrune: Optimization-Free Pruning for Any Feedforward 3D Gaussian Splatting Pipeline</a>
+          <div class="paper-authors"><strong>Nicola Leonetti</strong>, <span class="author">Federico Stella</span>, <span class="author">Aoxiang Fan</span>, <span class="author">Saqib Javed</span>, <span class="author">Pascal Fua</span>, <span class="author">Luigi Di Stefano</span></div>
           <div class="paper-venue"><em>arXiv</em>, 2026</div>
-          <div class="paper-links"><a href="https://arxiv.org/abs/XXXX.XXXXX">arXiv</a> / <a href="https://github.com/nicola-leonetti/">code</a></div>
-          <p class="paper-desc">One or two sentences describing the work.</p>
+          <div class="paper-links"><a href="https://nicola-leonetti.github.io/anyprune/">project page</a> / <a href="https://arxiv.org/abs/2611.32735">arXiv</a></div>
+          <p class="paper-desc">A small transformer-based neural network can be trained on top of any feedforward 3DGS pipeline to reduce the number of Gaussians while retaining visual quality.</p>
         </div>
       </article>
-      -->
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/placeholder.svg" alt="Master's thesis" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <span class="papertitle">Robustness of 3D Foundation Models</span>
+          <div class="paper-authors"><strong>Nicola Leonetti</strong></div>
+          <div class="paper-venue"><em>Master's thesis</em>, TUM &amp; University of Bologna, 2027</div>
+          <div class="paper-links">coming soon</div>
+          <p class="paper-desc">Work in progress on the robustness of 3D foundation models.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/placeholder.svg" alt="CUDA C raytracer" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://github.com/nicola-leonetti/cuda-c-raytracer" class="papertitle">CUDA C Raytracer</a>
+          <div class="paper-authors"><strong>Nicola Leonetti</strong></div>
+          <div class="paper-venue"><em>Project</em>, 2025</div>
+          <div class="paper-links"><a href="https://github.com/nicola-leonetti/cuda-c-raytracer">code</a></div>
+          <p class="paper-desc">A minimal CUDA C implementation of a raytracer inspired by <a href="https://raytracing.github.io/books/RayTracingInOneWeekend.html">Ray Tracing in One Weekend</a>.</p>
+        </div>
+      </article>
       </section>
 
       <footer class="site-footer">
